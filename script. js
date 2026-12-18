@@ -1,0 +1,11 @@
+function checkFile() {
+    const file = document.getElementById("fileInput").files[0];
+
+    if (file) {
+        document.getElementById("result").innerText =
+            "Selected file: " + file.name;
+    } else {
+        document.getElementById("result").innerText =
+            "Please select a file.";
+    }
+}
