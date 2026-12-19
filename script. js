@@ -4,11 +4,16 @@ async function checkFile() {
     const result = document.getElementById("result");
 
     if (!file) {
-        result.innerText = "Please select a file first.";
+        result.innerText = "Please select an image first.";
         return;
     }
 
-    result.innerText = "Uploading file...";
+    if (!file.type.startsWith("image/")) {
+        result.innerText = "Please select an image file.";
+        return;
+    }
+
+    result.innerText = "Checking image...";
 
     const formData = new FormData();
     formData.append("file", file);
@@ -26,6 +31,6 @@ async function checkFile() {
         result.innerText = data.message;
 
     } catch (error) {
-        result.innerText = "Backend connection failed.";
+        result.innerText = "Connection failed. Please try again.";
     }
 }
