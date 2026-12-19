@@ -1,15 +1,28 @@
 body {
     font-family: Arial, sans-serif;
-    background: #101827;
-    color: white;
     text-align: center;
-    padding: 40px;
+    background: #eef2ff;
+    padding: 30px;
 }
 
 h1 {
-    color: #38bdf8;
+    color: #243b80;
 }
 
-p {
-    font-size: 18px;
+input {
+    margin: 20px;
+}
+
+button {
+    background: #243b80;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#result {
+    margin-top: 20px;
+    font-weight: bold;
 }
