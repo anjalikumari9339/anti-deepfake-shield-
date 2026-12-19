@@ -2,10 +2,10 @@ function checkFile() {
     const input = document.getElementById("fileInput");
     const result = document.getElementById("result");
 
-    if (!input.files || input.files.length === 0) {
-        result.textContent = "Please select an image first.";
+    if (!input.files.length) {
+        result.textContent = "Please select a photo first.";
         return;
     }
 
-    result.textContent = "Image selected successfully: " + input.files[0].name;
+    result.textContent = "Photo selected: " + input.files[0].name;
 }
